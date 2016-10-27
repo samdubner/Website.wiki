@@ -9,10 +9,12 @@ This is a single chat room website! It is currently still in the works, but will
 * Creating Username
 * Sending Messages
 * Send & Receive Messages
+* Working Server
 
 ###Not Finished
 
-* Working Server
-* Multiple Chat Rooms???
+* Multiple Chat Rooms
+* Mobile Support 
+* Night Mode?
 
 
