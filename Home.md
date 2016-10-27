@@ -1,6 +1,6 @@
 #Welcome to the MorChan wiki!
 
-This is a single chat room website! It is currently still in the works, but will hopefully be done soon. I will hopefully have a domain for it as soon as it is finished. 
+This is a chat room website! It is currently still in the works, but you can see it at www.samueldubner.com
 
 ###Finished
 
