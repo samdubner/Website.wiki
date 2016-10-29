@@ -8,7 +8,7 @@ This is a chat room website! It is currently still in the works, but you can see
 * Basic Javascript
 * Creating Username
 * Sending Messages
-* Send & Receive Messages
+* Receive Messages
 * Working Server
 
 ###Not Finished
