@@ -15,6 +15,6 @@ This is a chat room website! It is currently still in the works, but you can see
 
 * Multiple Chat Rooms
 * Mobile Support 
-* Night Mode?
+* Night Mode
 
 
