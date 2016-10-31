@@ -13,8 +13,8 @@ This is a chat room website! It is currently still in the works, but you can see
 
 ###Not Finished
 
-* Multiple Chat Rooms
-* Mobile Support 
-* Night Mode
+* Multiple Chat Rooms (50%)
+* Mobile Support (0%)
+* Night Mode (0%)
 
 
