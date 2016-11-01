@@ -10,10 +10,12 @@ This is a chat room website! It is currently still in the works, but you can see
 * Sending Messages
 * Receive Messages
 * Working Server
+* Multiple Chat Rooms
 
 ###Not Finished
 
-* Multiple Chat Rooms
+* Automatically Join Chat Rooms Once Created
+* Extra Chat Room Controls for Creator
 * Mobile Support
 * Night Mode
 * Links in Chat
