@@ -17,6 +17,6 @@ This is a chat room website! It is currently still in the works, but you can see
 * Mobile Support
 * Night Mode
 * Links in Chat
-* Alerts for Messages
+* Alerts for Messages While Away
 
 
