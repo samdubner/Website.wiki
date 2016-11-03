@@ -20,5 +20,7 @@ This is a chat room website! It is currently still in the works, but you can see
 * Extra Chat Room Controls for Creator
 * Mobile Support
 * Night Mode
+* Ability to view previous messages
+* Trending page
 
 
