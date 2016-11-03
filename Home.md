@@ -11,6 +11,8 @@ This is a chat room website! It is currently still in the works, but you can see
 * Receive Messages
 * Working Server
 * Multiple Chat Rooms
+* Links in Chat
+* Alerts for Messages While Away
 
 ###Not Finished
 
@@ -18,7 +20,5 @@ This is a chat room website! It is currently still in the works, but you can see
 * Extra Chat Room Controls for Creator
 * Mobile Support
 * Night Mode
-* Links in Chat
-* Alerts for Messages While Away
 
 
