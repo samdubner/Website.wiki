@@ -16,7 +16,8 @@ This is a chat room website! It is currently still in the works, but you can see
 
 ###Not Finished
 
-* Automatically Join Chat Rooms Once Created
+* Join Room List
+* Make Rooms Private Option
 * Extra Chat Room Controls for Creator
 * Mobile Support
 * Night Mode
