@@ -13,11 +13,11 @@ This is a chat room website! It is currently still in the works, but you can see
 * Multiple Chat Rooms
 * Links in Chat
 * Alerts for Messages While Away
+* Join Room List
+* Make Rooms Private Option
 
 ###Not Finished
 
-* Join Room List
-* Make Rooms Private Option
 * Extra Chat Room Controls for Creator
 * Mobile Support
 * Night Mode
