@@ -15,9 +15,10 @@ This is a chat room website! It is currently still in the works, but you can see
 * Alerts for Messages While Away
 * Join Room List
 * Make Rooms Private Option
-
+---
 ###Not Finished
 
+* new easier to use UI 
 * Extra Chat Room Controls for Creator
 * Mobile Support
 * Night Mode
