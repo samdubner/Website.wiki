@@ -4,7 +4,7 @@ This is a chat room website! It is currently still in the works, but you can see
 
 ###Finished
 ---
-* UI
+* old UI
 * Basic JavaScript
 * Creating Username
 * Sending Messages
@@ -21,6 +21,7 @@ This is a chat room website! It is currently still in the works, but you can see
 * new easier to use UI 
 * Extra Chat Room Controls for Creator
 * Mobile Support
+* password protected rooms
 * Night Mode
 * Ability to view previous messages
 * Trending page
