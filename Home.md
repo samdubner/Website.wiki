@@ -4,7 +4,6 @@ This is a chat room website! It is currently still in the works, but you can see
 
 ###Finished
 ---
-
 * UI
 * Basic JavaScript
 * Creating Username
@@ -19,7 +18,6 @@ This is a chat room website! It is currently still in the works, but you can see
 
 ###Not Finished
 ---
-
 * new easier to use UI 
 * Extra Chat Room Controls for Creator
 * Mobile Support
