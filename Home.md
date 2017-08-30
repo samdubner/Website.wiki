@@ -1,6 +1,6 @@
 #Welcome to the MorChan wiki!
 
-This is a chat room website! It is currently still in the works, but you can see it at www.samueldubner.com. The website is only updates when there is major updates. The latest (possibly) working code can be found here on github.
+This is a chat room website! It is currently still in the works, but you can see it at www.samueldubner.com. The latest (possibly) working code can be found here on github.
 
 ###Finished
 ---
